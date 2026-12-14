@@ -132,7 +132,7 @@ public class FileCounter {
     }
 }
 
-Question 5 
+Question 5
 
 import java.io.*;
 
